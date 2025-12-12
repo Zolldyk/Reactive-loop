@@ -1,0 +1,20 @@
+# Compiler files
+cache/
+out/
+
+# Dependencies
+lib/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Dotenv file
+.env
+
+# Workflow and documentation (not committed to repo, but accessible to Claude Code)
+.bmad-core/
+.claude/
+.ignore/
+docs/
