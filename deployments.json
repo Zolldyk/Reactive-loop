@@ -1,0 +1,12 @@
+{
+  "reactive": {
+    "chainId": 5318007,
+    "reactive": "0x44F24BE7A79bcfc732C25D7a7e9e1386D93A7F44"
+  },
+  "sepolia": {
+    "chainId": 11155111,
+    "executor": "0x7dc2443bf0ac1a74DE95B2729D579ed79dB620aA",
+    "origin": "0xf51Bf63Aa5B916BD811cf78511fd88b86Fe19EBB",
+    "rvmId": "0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38"
+  }
+}

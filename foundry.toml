@@ -9,9 +9,13 @@ script = "script"
 solc_version = "0.8.20"
 optimizer = true
 optimizer_runs = 200
+via_ir = true
 
 # Formatting
 line_length = 120
+
+# File system permissions for deployment script
+fs_permissions = [{ access = "read-write", path = "./" }]
 
 # Remappings
 remappings = [
